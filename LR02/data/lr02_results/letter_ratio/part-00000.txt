@@ -1,0 +1,8 @@
+1	words=3; vowels=2; consonants=0; mean_vowels=0.667; mean_consonants=0.000; vowels_pct=100.00%; consonants_pct=0.00%
+3	words=1; vowels=1; consonants=2; mean_vowels=1.000; mean_consonants=2.000; vowels_pct=33.33%; consonants_pct=66.67%
+4	words=13; vowels=19; consonants=29; mean_vowels=1.462; mean_consonants=2.231; vowels_pct=39.58%; consonants_pct=60.42%
+5	words=6; vowels=12; consonants=18; mean_vowels=2.000; mean_consonants=3.000; vowels_pct=40.00%; consonants_pct=60.00%
+6	words=5; vowels=9; consonants=21; mean_vowels=1.800; mean_consonants=4.200; vowels_pct=30.00%; consonants_pct=70.00%
+7	words=3; vowels=10; consonants=11; mean_vowels=3.333; mean_consonants=3.667; vowels_pct=47.62%; consonants_pct=52.38%
+8	words=3; vowels=9; consonants=15; mean_vowels=3.000; mean_consonants=5.000; vowels_pct=37.50%; consonants_pct=62.50%
+9	words=1; vowels=4; consonants=5; mean_vowels=4.000; mean_consonants=5.000; vowels_pct=44.44%; consonants_pct=55.56%

@@ -1,0 +1,3 @@
+Hello, HELLO! world. Python; MapReduce: data, data.
+Мова, мова! Україна; дані, алгоритм.
+П'ять, п’ять, пʼять. 123 — тест-тест.

@@ -1,0 +1,14 @@
+test_apostrophes (test_lr02.MapReduceTests.test_apostrophes) ... ok
+test_clean_mapper (test_lr02.MapReduceTests.test_clean_mapper) ... ok
+test_count_reducers (test_lr02.MapReduceTests.test_count_reducers) ... ok
+test_empty_input (test_lr02.MapReduceTests.test_empty_input) ... ok
+test_length_boundary (test_lr02.MapReduceTests.test_length_boundary) ... ok
+test_letter_mapper (test_lr02.MapReduceTests.test_letter_mapper) ... ok
+test_letter_ratio (test_lr02.MapReduceTests.test_letter_ratio) ... ok
+test_no_classified_letters (test_lr02.MapReduceTests.test_no_classified_letters) ... ok
+test_punctuation_and_case (test_lr02.MapReduceTests.test_punctuation_and_case) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK

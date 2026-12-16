@@ -1,0 +1,12 @@
+analysis	1
+banana	1
+longer	1
+mapreduce	1
+orange	1
+python	1
+rhythm	1
+science	1
+алгоритм	1
+здоровя	1
+компютер	1
+україна	1
