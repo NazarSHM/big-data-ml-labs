@@ -5,18 +5,7 @@
 | Робота | Матеріали |
 |---|---|
 | [ЛР 1. Аналіз галузевого кейсу за моделлю 5V](LR01/) | [Звіт](LR01/LR01_Shmahailo.pdf) |
-| [ЛР 2. Базові операції MapReduce](LR02/) | [Код](LR02/src/student_jobs/) · [Результати](LR02/data/lr02_results/) · [Звіт](LR02/LR02_Shmahailo.pdf) |
+| [ЛР 2. Базові операції MapReduce](LR02/) | [Код](LR02/src/student_jobs/) · [Результати](LR02/data/lr02_results/) · [Тести](LR02/tests/) |
 | [ЛР 3. Класифікація](LR03/) | Заплановано |
 | [ЛР 4. Кластеризація та PCA](LR04/) | Заплановано |
 
-## Перевірка ЛР 2
-
-З кореня репозиторію в PowerShell з Python 3.12
-
-```powershell
-Set-Location LR02
-py -3.12 demo.py
-py -3.12 -m unittest discover -s tests -p test_lr02.py -v
-```
-
-[Інструкція для навчального фреймворку](LR02/README.md)
