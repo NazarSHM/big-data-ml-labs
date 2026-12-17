@@ -1,0 +1,19 @@
+test_cv_pipelines (test_experiment.ExperimentTests.test_cv_pipelines) ... ok
+test_cv_summary (test_experiment.ExperimentTests.test_cv_summary) ... ok
+test_dataset_schema (test_experiment.ExperimentTests.test_dataset_schema) ... ok
+test_export_roundtrip (test_experiment.ExperimentTests.test_export_roundtrip) ... ok
+test_metrics_independent_calculation (test_experiment.ExperimentTests.test_metrics_independent_calculation) ... ok
+test_no_positive_predictions (test_experiment.ExperimentTests.test_no_positive_predictions) ... ok
+test_predictions_and_confusion_matrix (test_experiment.ExperimentTests.test_predictions_and_confusion_matrix) ... ok
+test_prescribed_configurations (test_experiment.ExperimentTests.test_prescribed_configurations) ... ok
+test_reference_predictions (test_experiment.ExperimentTests.test_reference_predictions) ... ok
+test_scaler_fitted_only_on_train (test_experiment.ExperimentTests.test_scaler_fitted_only_on_train) ... ok
+test_scaling_statistics_match_features (test_experiment.ExperimentTests.test_scaling_statistics_match_features) ... ok
+test_split_class_counts (test_experiment.ExperimentTests.test_split_class_counts) ... ok
+test_split_is_disjoint_complete_and_reproducible (test_experiment.ExperimentTests.test_split_is_disjoint_complete_and_reproducible) ... ok
+test_target_mapping (test_experiment.ExperimentTests.test_target_mapping) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.937s
+
+OK
