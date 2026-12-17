@@ -1,0 +1,3 @@
+variant,min_partition_ARI,mean_partition_ARI,silhouette_mean,silhouette_std,silhouette_min,silhouette_max,silhouette_range,ARI_vs_cultivar_mean,ARI_vs_cultivar_std,ARI_vs_cultivar_min,ARI_vs_cultivar_max,ARI_vs_cultivar_range
+scaled,1,1,0.2848589192,0,0.2848589192,0.2848589192,0,0.8974949815,0,0.8974949815,0.8974949815,0
+raw,1,1,0.5711381938,0,0.5711381938,0.5711381938,0,0.3711137182,0,0.3711137182,0.3711137182,0

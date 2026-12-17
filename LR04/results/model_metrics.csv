@@ -1,0 +1,3 @@
+variant,k,silhouette,silhouette_in_scaled_space,ARI,cluster_sizes
+scaled,3,0.2848589192,0.2848589192,0.8974949815,0: 65; 1: 51; 2: 62
+raw,3,0.5711381938,0.1080137022,0.3711137182,0: 62; 1: 47; 2: 69

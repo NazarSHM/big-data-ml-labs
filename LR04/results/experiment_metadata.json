@@ -1,0 +1,75 @@
+{
+  "dataset": "Wine (scikit-learn)",
+  "n_samples": 178,
+  "n_features": 13,
+  "feature_names": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280/od315_of_diluted_wines",
+    "proline"
+  ],
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "random_state": 42,
+  "stability_seeds": [
+    42,
+    0,
+    1,
+    7,
+    21
+  ],
+  "n_init": 10,
+  "kmeans_init": "k-means++",
+  "kmeans_algorithm": "lloyd",
+  "k_values": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "baseline_k": 2,
+  "selected_k": 3,
+  "elbow_candidate": 3,
+  "pca_solver": "full",
+  "components_for_90_percent": 8,
+  "pca_2d_variance": 0.5540633835693531,
+  "plan_thresholds": {
+    "min_silhouette": 0.25,
+    "max_silhouette_range": 0.03,
+    "min_stability_ARI": 0.9,
+    "min_domain_ARI": 0.75,
+    "min_domain_ARI_gain": 0.2
+  },
+  "plan_checks": {
+    "silhouette_threshold": true,
+    "not_below_baseline": true,
+    "silhouette_range": true,
+    "partition_stability": true,
+    "domain_agreement": true,
+    "scaling_hypothesis": true,
+    "structure_accepted": true
+  },
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  }
+}

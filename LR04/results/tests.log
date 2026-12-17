@@ -1,0 +1,23 @@
+test_acceptance_rejects_unstable_partition (test_experiment.WineExperimentTests.test_acceptance_rejects_unstable_partition) ... ok
+test_ari_invariant_to_label_permutation (test_experiment.WineExperimentTests.test_ari_invariant_to_label_permutation) ... ok
+test_dataset_shape_and_labels (test_experiment.WineExperimentTests.test_dataset_shape_and_labels) ... ok
+test_diagnostics (test_experiment.WineExperimentTests.test_diagnostics) ... ok
+test_exports (test_experiment.WineExperimentTests.test_exports) ... ok
+test_iqr_rule (test_experiment.WineExperimentTests.test_iqr_rule) ... ok
+test_k_search (test_experiment.WineExperimentTests.test_k_search) ... ok
+test_metrics_and_common_space (test_experiment.WineExperimentTests.test_metrics_and_common_space) ... ok
+test_model_configuration_and_cluster_sizes (test_experiment.WineExperimentTests.test_model_configuration_and_cluster_sizes) ... ok
+test_pca_minimum_components (test_experiment.WineExperimentTests.test_pca_minimum_components) ... ok
+test_pca_variances (test_experiment.WineExperimentTests.test_pca_variances) ... ok
+test_projection_and_orthogonality (test_experiment.WineExperimentTests.test_projection_and_orthogonality) ... ok
+test_reproducibility (test_experiment.WineExperimentTests.test_reproducibility) ... ok
+test_scaling_means_and_variances (test_experiment.WineExperimentTests.test_scaling_means_and_variances) ... ok
+test_selection_rule (test_experiment.WineExperimentTests.test_selection_rule) ... ok
+test_stability_seed_count_and_pairs (test_experiment.WineExperimentTests.test_stability_seed_count_and_pairs) ... ok
+test_stability_summary (test_experiment.WineExperimentTests.test_stability_summary) ... ok
+test_variance_shares (test_experiment.WineExperimentTests.test_variance_shares) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.309s
+
+OK
