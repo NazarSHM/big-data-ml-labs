@@ -1,18 +1,4 @@
-# Big Data & Machine Learning Labs
-
-A collection of practical exercises in data processing and machine learning completed at Igor Sikorsky Kyiv Polytechnic Institute.
-
-**Focus:** Python · MapReduce · supervised learning · clustering · PCA
-
-## Explore the work
-
-| Project | Highlights |
-| --- | --- |
-| [MapReduce](LR02/) | Word counts, filtering and aggregation; includes source code and sample outputs. |
-| [Classification](LR03/) | Classification experiments, evaluation and a reproducible notebook. |
-| [Clustering and PCA](LR04/) | Unsupervised learning, feature scaling and dimensionality reduction. |
-
-## Coursework (Ukrainian)
+# Обробка надвеликих масивів даних
 
 КПІ ім. Ігоря Сікорського · ТР-62мп · 2026
 
